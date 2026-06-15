@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1200px;height:630px;overflow:hidden}
+  body{
+    font-family:"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;
+    background:#f6f1e7;
+    background-image:radial-gradient(circle at 18% 12%,#fbf6ec 0,transparent 42%),
+                     radial-gradient(circle at 88% 92%,#ece0c8 0,transparent 45%);
+    position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  }
+  .bar{position:absolute;top:0;left:0;right:0;height:14px;
+    background:linear-gradient(90deg,#1f6f8b 0 45%,#c79a3a 45% 55%,#b23a48 55% 100%)}
+  .tag{letter-spacing:.5em;font-size:22px;color:#8a7f6b;font-weight:700;margin-bottom:6px}
+  h1{font-size:104px;font-weight:900;letter-spacing:-.02em;line-height:1;
+    background:linear-gradient(90deg,#1f6f8b,#1d2230 46%,#b23a48);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{font-size:30px;color:#5a5345;margin-top:18px;font-weight:600}
+  .row{display:flex;align-items:center;gap:46px;margin-top:40px}
+  .side{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .badge{width:120px;height:120px;border-radius:26px;display:flex;align-items:center;justify-content:center;
+    color:#fff;font-size:30px;font-weight:900;box-shadow:0 12px 26px rgba(29,34,48,.22)}
+  .zinc{background:linear-gradient(160deg,#3aa8c1,#1f6f8b)}
+  .mbk{background:linear-gradient(160deg,#e0626f,#b23a48)}
+  .label{font-size:22px;font-weight:800;color:#3a3630}
+  .vs{font-size:58px;font-weight:900;color:#c79a3a;font-family:Georgia,serif;text-shadow:2px 2px 0 #7a5a12}
+  .foot{position:absolute;bottom:34px;font-size:20px;color:#8a7f6b;font-weight:600}
+</style></head>
+<body>
+  <div class="bar"></div>
+  <div class="tag">2024 · 대한민국 M&amp;A 大戰</div>
+  <h1>고려아연 大戰</h1>
+  <div class="sub">그림으로 읽는 경영권 분쟁 · 8막 + 용어해설</div>
+  <div class="row">
+    <div class="side"><div class="badge zinc">高麗</div><div class="label">고려아연 · 최윤범</div></div>
+    <div class="vs">VS</div>
+    <div class="side"><div class="badge mbk">MBK</div><div class="label">영풍 · MBK파트너스</div></div>
+  </div>
+  <div class="foot">공개매수 · 자사주매입 · 유상증자 · 집중투표제 · 위임장 대결</div>
+</body></html>
